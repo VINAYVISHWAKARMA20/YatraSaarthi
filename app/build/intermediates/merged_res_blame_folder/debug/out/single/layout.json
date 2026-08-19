@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/fragment_tourist.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_tourist.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/item_timeline_event.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/item_timeline_event.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/activity_incident_detail.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/activity_incident_detail.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/activity_main.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/fragment_dashboard.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/dialog_incident_packet.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_incident_packet.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/dialog_safety_popup.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_safety_popup.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/dialog_emergency_qr.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_emergency_qr.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/fragment_simulator.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_simulator.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-mergeDebugResources-32:/layout/dialog_route_planning.xml",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_route_planning.xml"
+    }
+]

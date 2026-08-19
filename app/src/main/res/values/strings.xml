@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">YatraSaarthi</string>
+    <string name="tourist_safety_session">Tourist Safety Session</string>
+    <string name="session_id">Session ID: SES-8271</string>
+    <string name="safe">SAFE</string>
+    <string name="jri_label">Journey Risk Index: 08 / 100</string>
+
+    <string name="journey_title">Shillong → Nongriat</string>
+    <string name="started_time">09:00 AM</string>
+    <string name="expected_arrival">05:30 PM</string>
+    <string name="next_checkpoint">Checkpoint B</string>
+    <string name="eta_time">02:30 PM</string>
+
+    <string name="last_verified_title">Last Verified Safe Point</string>
+    <string name="last_verified_location">Checkpoint A</string>
+    <string name="last_verified_time">Reached at 11:42 AM</string>
+
+    <string name="sos_button">SOS</string>
+
+    <!-- Simulator -->
+    <string name="sim_title">Journey Scenario Simulator</string>
+    <string name="sim_subtitle">Prototype Testing Module</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tourist Safety Command Dashboard</string>
+
+    <!-- Navigation -->
+    <string name="nav_tourist">Tourist Session</string>
+    <string name="nav_simulator">Simulator</string>
+    <string name="nav_dashboard">Command Center</string>
+</resources>

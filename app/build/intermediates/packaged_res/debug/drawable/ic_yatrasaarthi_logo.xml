@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+  <!-- Gradient Background Squircle -->
+  <path
+      android:pathData="M24,0 L104,0 A24,24 0 0 1 128,24 L128,104 A24,24 0 0 1 104,128 L24,128 A24,24 0 0 1 0,104 L0,24 A24,24 0 0 1 24,0 Z"
+      android:fillColor="#0284C7"/>
+  <!-- Sun -->
+  <path
+      android:pathData="M104,36 A14,14 0 1 1 76,36 A14,14 0 1 1 104,36 Z"
+      android:fillColor="#FDE047"/>
+  <!-- Mountain Range background -->
+  <path
+      android:pathData="M16,92 L46,48 L76,92 Z"
+      android:fillColor="#0369A1"/>
+  <path
+      android:pathData="M56,92 L86,38 L116,92 Z"
+      android:fillColor="#0E7490"/>
+  <!-- Location Pin Emblem -->
+  <path
+      android:pathData="M64,18 C48.5,18 36,30.5 36,46 C36,66 64,96 64,96 C64,96 92,66 92,46 C92,30.5 79.5,18 64,18 Z M64,58 C57.4,58 52,52.6 52,46 C52,39.4 57.4,34 64,34 C70.6,34 76,39.4 76,46 C76,52.6 70.6,58 64,58 Z"
+      android:fillColor="#FFFFFF"/>
+  <!-- Protecting Hand / Shield Path -->
+  <path
+      android:pathData="M28,96 C40,114 88,114 100,96 C84,106 44,106 28,96 Z"
+      android:fillColor="#38BDF8"/>
+</vector>

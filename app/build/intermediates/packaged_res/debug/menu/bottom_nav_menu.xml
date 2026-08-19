@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_tourist"
+        android:icon="@drawable/ic_tourist"
+        android:title="Tourist App" />
+    <item
+        android:id="@+id/navigation_simulator"
+        android:icon="@drawable/ic_simulator"
+        android:title="Simulator" />
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Command Dashboard" />
+</menu>

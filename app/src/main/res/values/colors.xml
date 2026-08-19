@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- YatraSaarthi Light Theme Colors -->
+    <color name="bg_light">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_elevated">#F1F5F9</color>
+    <color name="bg_header">#0284C7</color>
+    <color name="border_slate">#E2E8F0</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- Brand Accents -->
+    <color name="accent_blue">#0284C7</color>
+    <color name="accent_blue_dark">#0369A1</color>
+    <color name="accent_blue_light">#E0F2FE</color>
+    <color name="accent_teal">#0D9488</color>
+
+    <!-- State: SAFE -->
+    <color name="state_safe">#059669</color>
+    <color name="state_safe_bg">#D1FAE5</color>
+    <color name="state_safe_text">#065F46</color>
+
+    <!-- State: WATCH -->
+    <color name="state_watch">#D97706</color>
+    <color name="state_watch_bg">#FEF3C7</color>
+    <color name="state_watch_text">#92400E</color>
+
+    <!-- State: ELEVATED RISK -->
+    <color name="state_elevated">#EA580C</color>
+    <color name="state_elevated_bg">#FFEDD5</color>
+    <color name="state_elevated_text">#9A3412</color>
+
+    <!-- State: POTENTIAL INCIDENT -->
+    <color name="state_potential">#DC2626</color>
+    <color name="state_potential_bg">#FEE2E2</color>
+    <color name="state_potential_text">#991B1B</color>
+
+    <!-- State: CONFIRMED INCIDENT -->
+    <color name="state_confirmed">#B91C1C</color>
+    <color name="state_confirmed_bg">#FCA5A5</color>
+    <color name="state_confirmed_text">#7F1D1D</color>
+
+    <!-- Button colors -->
+    <color name="sos_red">#DC2626</color>
+    <color name="sos_red_pressed">#991B1B</color>
+    <color name="btn_sim_normal">#F1F5F9</color>
+    <color name="btn_sim_stroke">#CBD5E1</color>
+
+    <!-- Map Light Mode Colors -->
+    <color name="map_bg">#F1F5F9</color>
+    <color name="map_route_planned">#0284C7</color>
+    <color name="map_route_actual">#DC2626</color>
+    <color name="map_grid">#E2E8F0</color>
+    <color name="map_checkpoint">#059669</color>
+
+    <!-- Base Android -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

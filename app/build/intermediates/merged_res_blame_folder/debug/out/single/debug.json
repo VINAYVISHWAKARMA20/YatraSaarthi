@@ -1,0 +1,178 @@
+[
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_dialog_rounded.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_dialog_rounded.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_fragment_dashboard.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_sos_button.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_sos_button.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_dialog_safety_popup.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_safety_popup.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_yatrasaarthi_app_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_yatrasaarthi_app_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/xml_backup_rules.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_activity_incident_detail.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/activity_incident_detail.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_dialog_emergency_qr.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_emergency_qr.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_badge_confirmed.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_badge_confirmed.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_badge_watch.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_badge_watch.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_dashboard.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_simulator.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_simulator.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_yatrasaarthi_logo.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_yatrasaarthi_logo.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_badge_potential.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_badge_potential.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_sim_button.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_sim_button.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-hdpi_ic_yatrasaarthi_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-hdpi/ic_yatrasaarthi_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxhdpi_ic_yatrasaarthi_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxhdpi/ic_yatrasaarthi_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_dialog_route_planning.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_route_planning.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-mdpi_ic_yatrasaarthi_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-mdpi/ic_yatrasaarthi_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_fragment_simulator.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_simulator.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxxhdpi_ic_yatrasaarthi_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxxhdpi/ic_yatrasaarthi_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xhdpi_ic_yatrasaarthi_logo.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xhdpi/ic_yatrasaarthi_logo.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_badge_safe.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_badge_safe.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_ic_tourist.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/ic_tourist.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_badge_elevated.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_badge_elevated.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_item_timeline_event.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/item_timeline_event.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_dialog_incident_packet.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/dialog_incident_packet.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/layout_fragment_tourist.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/layout/fragment_tourist.xml"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sih.touristsafety.app-main-35:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sih.touristsafety.app-merged_res-33:/xml_data_extraction_rules.xml.flat",
+        "source": "com.sih.touristsafety.app-main-35:/xml/data_extraction_rules.xml"
+    }
+]
